@@ -1,0 +1,14 @@
+# Virtual environments
+abir/
+backend/venv/
+frontend/venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Output files
+output_*.txt
+
+# Environment variables
+.env

@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: ./backend
+    container_name: backend_container
+    volumes:
+      - ./backend:/app/backend/data/    
+    # command: sh -c "python /opt/app/main.py && tail -f /dev/null"
+
+  frontend:
+    build: ./frontend
+    container_name: frontend_container
+    # volumes:
+    #   - ./data/a:/app    
+    # command: sh -c "python /opt/app/main.py && tail -f /dev/null"
+
+volumes:
+  data:
